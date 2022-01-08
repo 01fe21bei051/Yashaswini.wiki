@@ -1,7 +1,13 @@
-Welcome to the Yashaswini wiki!
+Welcome to the Yashaswini wiki
 
-|------|------|
 |Yashaswini S Murgod|
-|Gandhinagar Dharwad|![Image1](https://www.pexels.com/photo/silhouette-photo-of-woman-sitting-near-trees-during-golden-hour-1204135/)
-
+|-------------------|
+|Gandhinagar Dharwad|
+![Girl1](https://wallpaperaccess.com/download/single-girl-4742399)
 |Dance|
+
+|Aishwarya C Herakal|
+|-------------------|
+|Badami|
+![Girl 12](https://wallpaperaccess.com/download/single-girl-4742401)
+|Reading books|
