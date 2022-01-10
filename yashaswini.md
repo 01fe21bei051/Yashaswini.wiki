@@ -1,0 +1,1 @@
+![jk](https://www.researchgate.net/profile/Yousef-Abueejela/publication/274692794/figure/fig1/AS:669574953447434@1536650517290/Drilling-System-Prototype.jpg)
