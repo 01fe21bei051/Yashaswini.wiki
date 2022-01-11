@@ -29,9 +29,22 @@ There are three types namely
 * Red indicator-to indicate drilling operation.
 * Yellow indicator-indicates rotatary disk operations.
 
+First stage:
+
+Sensors and switches are used to collect information about the operation(input devices).
+
+Second stage:
+
+It is the controller which is brain of the system.Which get information through the sensor and take the decision.
+
+Third stage:
+
+Actuator and indicators are used (output devices) which gets order from the controller.
 
 
+Forth stage:
 
+Is mechanical structure and design of automatic drilling machine process.
 
 
 Components   
@@ -47,24 +60,15 @@ Components
 |Relay|Electromagnetic induction|
 
 
-                      
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+  General features.
+|maximum no of inputs|16|
+|---------------------|---|
+ |Power supply|100-200VAC|
+|Output type|transistor|
+|Power consumption|30VA|
+|Weight(kg)|0.65|
+|Dimensions|136×90×87|
+                  
 
 
 (https://www.researchgate.net/profile/Yousef-Abueejela/publication/274692794/figure/fig1/AS:669574953447434@1536650517290/Drilling-System-Prototype.jpg)> 
@@ -77,4 +81,11 @@ Components
 ![image 3](https://www.researchgate.net/profile/Yousef-Abueejela/publication/274692794/figure/fig1/AS:669574953447434@1536650517290/Drilling-System-Prototype.jpg)
 
 ![image 5](https://forumautomation.com/uploads/default/original/2X/1/193fc068b2ecf9ede061b96467a28b953f4a6566.jpg)
+
+
+Conclusion:
+
+This prototype is done to drill a small hole in a wood work piece about (8mm) in depth and perform drilling for 3objects per min in order to increase the efficiency of small drilling machine instead human work.
+
+Cost estimated around 1500rupees.
 
