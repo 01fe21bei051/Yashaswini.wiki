@@ -1,12 +1,44 @@
   A machine used for drilling,reaming and tapping holes.
 
-|Components|    
-|-----------|
-|Electrical|
-|Sensors|
-|Switch|
-|DC|
+Apparatus:
+1. Sensors-They are very important device in industrial control system,
+which translate a physical phenomenon into acceptable signal
+There is one type
+*Proximity sensor-Electronic device,
+non contact type used to detect presence or absence of the object
 
+2.Switches-Electrical or electronic device used to turn off or on the flow of electricity
+They used two type namely
+*Limit switch-Is the main of switches used in automatic control
+upper-helps in putting the system in home position.
+lower-helps in drills inside the object.
+**Toggle switch-it is the simplest switch used here.this is controlled by hand.
+
+
+3. Actuators-Helps in rotating the object from side to another side by rotating the upper rotary disk.
+It includes DC motor
+It has been a part of industrial applications for years.these can be used as elevators,marine applications> ,paper,plastic,rubber,steel etc.
+
+
+4.Relays-They are simple switches operated both electrical and mechanical.
+they increases current and voltage when required.
+
+5.Indicators-
+
+
+
+
+Components   
+|Electrical|working principle|
+|-----------|----------------|
+|Sensors|Principle of resistance|
+|Switch|Electric circuit|
+|DC|Lorentz law|
+
+|Mechanical|Working principle|
+|------------|----------------|
+|Actuators|circular to linear conversion|
+|Relay|Electromagnetic induction|
 
 
                       
