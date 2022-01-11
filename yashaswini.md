@@ -49,16 +49,18 @@ Is mechanical structure and design of automatic drilling machine process.
 
 Components   
 |Electrical|working principle|links|
-|-----------|----------------|http://Reserchgate.in|
+|-----------|----------------|
 |Sensors|Principle of resistance|
 |Switch|Electric circuit|
 |DC|Lorentz law|
 
 |Mechanical|Working principle|links|
 |------------|----------------|
-|Actuators|circular to linear conversion|http://Reserchgate.in|
+|Actuators|circular to linear conversion|
 |Relay|Electromagnetic induction|
 
+
+http://Reserchgate.in
 
   General features.
 |maximum no of inputs|16|
