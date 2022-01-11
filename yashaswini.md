@@ -1,9 +1,15 @@
   A machine used for drilling,reaming and tapping holes.
 
-|Components|
-|----------|--------|----------|
-|Electrical|Mechanical|working 
-                        principle|
+|Components|    
+|-----------|
+|Electrical|
+|Sensors|
+|Switch|
+|DC|
+
+
+
+                      
 
 
 
