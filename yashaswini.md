@@ -23,7 +23,13 @@ It has been a part of industrial applications for years.these can be used as ele
 4.Relays-They are simple switches operated both electrical and mechanical.
 they increases current and voltage when required.
 
-5.Indicators-
+5.Indicators-they are used to monitor the operation and telecommunication and electric circuit for indicator signal,accident signal and other indicator signal.
+There are three types namely
+* Green indicator-it shows the system working state.
+* Red indicator-to indicate drilling operation.
+* Yellow indicator-indicates rotatary disk operations.
+
+
 
 
 
