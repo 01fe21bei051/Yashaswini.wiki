@@ -49,15 +49,15 @@ Is mechanical structure and design of automatic drilling machine process.
 
 Components   
 |Electrical|working principle|links|
-|-----------|----------------|
-|Sensors|Principle of resistance|
+|-----------|----------------|------|
+|Sensors|Principle of resistance|http://Reserchgate.in|
 |Switch|Electric circuit|
 |DC|Lorentz law|
 
 |Mechanical|Working principle|links|
-|------------|----------------|
+|------------|----------------|-----|
 |Actuators|circular to linear conversion|
-|Relay|Electromagnetic induction|
+|Relay|Electromagnetic induction|http://Reserchgate.in|
 
 
 http://Reserchgate.in
